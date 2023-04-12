@@ -13,7 +13,7 @@ Ejs: https://github.com/Marwaxhello/connect-your-tribe-squad-page/blob/main/view
 
 <img width="800" alt="Screenshot 2023-04-12 at 18 14 03" src="https://user-images.githubusercontent.com/112861555/231518680-93065c30-6645-49e0-83f7-734ddf466fcc.png">
 
-### Animatie
+### Animatie met Javascript
 Ik wou hier een animatie toevoegen om mijn pagina wat meer design te geven. Wat het doet: De woord "squad page" verdwijnt en komt terug. Ik heb hier inspiratie op [codepen.nl](https://codepen.io/Momika/pen/ydaWmQ) gehaald. Lees verder om te zien hoe ik dit heb gedaan! 
 
 <img width="399" alt="Screenshot 2023-04-12 at 18 19 12" src="https://user-images.githubusercontent.com/112861555/231519922-75cb63a5-1d3d-467f-9b61-2f8fe1b5d8a1.png">
