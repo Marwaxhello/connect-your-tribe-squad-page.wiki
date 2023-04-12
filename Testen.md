@@ -33,3 +33,10 @@ Ivar:
 
 <img width="500" alt="Screenshot 2023-04-12 at 18 46 41" src="https://user-images.githubusercontent.com/112861555/231526446-894a01e9-2553-4f37-9f9d-5e78bc429a8f.png">
 
+### Issues Labeling
+
+Ik label mijn issues om later weer bepaalde dingen kan herinneren en ook zodat mijn docenten of medestuden kunnen zie bijvoorbeeld als ik ergens hun nodig heb of al ik daar hulp heb gehad.
+
+<img width="426" alt="Screenshot 2023-04-12 at 22 37 04" src="https://user-images.githubusercontent.com/112861555/231579157-4d22f88f-003c-4e1b-b828-f994180c1ee5.png">
+
+
